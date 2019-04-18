@@ -2,7 +2,7 @@
 
 # Catalog Planet Labs Plugin  
 
-***Catalog Planet Labs*** makes it easy to add images from Planet Labs API. This plugin, a panel window, lets you get images from the Planet Labs API(Version 1), by performing searches for images that intersect with the extent of the map window.
+***Catalog Planet Labs*** makes it easy to add images from Planet Labs API. This plugin, a panel window, lets you get images from the Planet Labs API(Version 1), by performing searches for images that intersect with the extent of the map window.  
 
 ## Steps: ##  
 
@@ -11,12 +11,13 @@ When run the first time the plugin, will need enter the Key.
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/key_enter.png "Key enter")  
 If you want save yours key, mark 'Register', so, the next time, you won't need type again.  
 After the key has been typed or registered, you can copy this to clipboard or clean its the register.  
-![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/key_clipboard_clean.png "Key clipboard or clean")
+![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/key_clipboard_clean.png "Key clipboard or clean")  
+Yours key define the type of license for using images(download and tiles service).
 
 * ***Search images***  
 First, you need have a layer in view. Next you go to a region where you want the images.  
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/planet_place.png "Planet")
-Select the image type(Planet, Rapideye or Skysat), the yours key define what type of images you can use, and, the range of dates.  
+Select the image type(Planet, Rapideye or Skysat) and, the range of dates.  
 The Search will made using the extent of view and the range of dates. The result will be a ***catalog layer***.  
 ***Catalog layer*** is a temporary vector layer with footprint of images and their metadata.   
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/catalog_layer.png "Catalog layer")
