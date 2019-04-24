@@ -34,7 +34,7 @@ For download TIF images, the image need be active in Planet server(status). Only
     Example:  
     map_get( map_get( map_get( json_to_map( "meta_json" ), 'assets_status' ), 'a_analytic' ), 'status' ) = 'active'
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/expression.png "Expression")  
-    * When you download, the status is updated, if the value is inactive, the download will request to activate. 
+    * When you are downloading, the status of images are updated, if the value is inactive, the download will request to activate. 
     * If have images with status different of 'active', will be show a message with the theirs total.  
 
     The monthly mosaic images can only be added how XYZ tiles.  
