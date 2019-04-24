@@ -30,12 +30,12 @@ The catalog layer has a custom form and actions.
 You can add XYZ tiles or TIF files. If catalog layer have some features(images) selected, only the images of features selected will go added, otherwise, all images of catalog layer will go added.  
 For download TIF images, the image need be active in Planet server(status). Only analytic images will be download.  
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/status_image.png "Image status")  
-    * See metadata if your image is active for download. You can use the expression for select, you can do a double click in status item, and, the expression will be created and send to clipboard.  
+    * See metadata if your image is active for download. You can use the expression for select, you can do a double click in status item(Key), and, the expression will be created and send to clipboard. If you make a double click in value of status, the value will go to clipboard.  
     Example:  
     map_get( map_get( map_get( json_to_map( "meta_json" ), 'assets_status' ), 'a_analytic' ), 'status' ) = 'active'
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/expression.png "Expression")  
-    * To activate the images, perform the action 'Active assets'. 
-    * Use 'Update assets status' action to see the current status.  
+    * When you download, the status is updated, if the value is inactive, the download will request to activate. 
+    * If have images with status different of 'active', will be show a message with the theirs total.  
 
     The monthly mosaic images can only be added how XYZ tiles.  
 ![alt-text-1](https://github.com/lmotta/catalogpl_plugin/blob/qgis3/doc/monthly_mosaics.png "Monthly mosaic")
@@ -44,5 +44,3 @@ For download TIF images, the image need be active in Planet server(status). Only
 ## Considerations: ##  
 
 * It is a product from Planet Explorers program (https://www.planet.com/explorers/), it is not an official Planet Labs's plugin.
-
-* This plugin is currently experimental.
